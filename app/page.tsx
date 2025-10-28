@@ -109,7 +109,7 @@ export default function ChatPage() {
     try {
       const response = await fetch(
         // 'https://754ddfd59c70.ngrok-free.app/webhook/bf4dd093-bb02-472c-9454-7ab9af97bd1d',
-        `https://n8n-service.dztkg13mw20aw.us-east-1.cs.amazonlightsail.com/webhook/bf4dd093-bb02-472c-9454-7ab9af97bd1d`,
+        `https://n8n-service.dztkg13mw20aw.us-east-1.cs.amazonlightsail.com/webhook-test/bf4dd093-bb02-472c-9454-7ab9af97bd1d`,
         {
           method: 'POST',
           headers: {
@@ -277,3 +277,4 @@ export default function ChatPage() {
     </div>
   )
 }
+
