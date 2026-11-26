@@ -1,3 +1,4 @@
+# Backend is Turned off site will not respond
 # ChatBot App
 
 A simple, responsive chat application built with Next.js, TypeScript, and Tailwind CSS. This app integrates with a webhook API to send messages and receive responses.
